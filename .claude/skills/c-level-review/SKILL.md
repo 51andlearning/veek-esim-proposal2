@@ -2,27 +2,23 @@
 name: c-level-review
 description: >-
   Edward's mandatory customer executive review. Before any document, deck, proposal, pitch, report, email, website or app is shown to Edward or marked ready, review it
-  critically as the customer's C-level panel would read it - finance, marketing, legal, sales, procurement and service quality - fix what can be fixed, and attach a short
-  panel verdict. Use for every deliverable produced for Edward, including routine outputs, Approvals items, EXCO and Group Sales reports, proposals and client sites, even
-  if Edward does not ask for a review.
+  critically as the customer's C-level panel would read it - finance, technology, marketing, legal, sales, procurement and service quality -
+  fix what can be fixed, and attach a short panel verdict. Use for every deliverable produced for Edward, including routine outputs, Approvals items,
+  EXCO and Group Sales reports, proposals and client sites, even if Edward does not ask for a review.
 ---
 # Customer executive review
-
-Edward Wicks (CCO, MVNE) set this rule on 10 December 2026. Every deliverable goes through this review before Edward sees it. Apply the plain-english-qa standard as well.
-This skill does not replace it.
+Edward Wicks (CCO, MVNE) set this rule on 10 December 2026 and added the CTO seat the same day.
+Every deliverable goes through this review before Edward sees it. Apply the plain-english-qa standard as well. This skill does not replace it.
 
 ## 1. Name the reader
-
 Before reviewing, write down three things.
 - The customer: the company that receives the work. For an internal report, the reader is EXCO or the Group Sales team.
 - The decision the work asks for, such as "sign the MVNO Light order form" or "approve the Q1 launch budget".
 - The stage of the deal in Deal Funnel, because a first meeting needs different proof from a contract.
-
 If you cannot name the reader or the decision, the work is not ready. Fix that first.
 
 ## 2. Read it as each executive
-
-Read the whole deliverable six times, once per seat. For each seat, ask the questions below and note every failure with its location.
+Read the whole deliverable seven times, once per seat. For each seat, ask the questions below and note every failure with its location.
 
 **Chief Financial Officer**
 - Does every figure have a source, and do the totals add up?
@@ -30,6 +26,13 @@ Read the whole deliverable six times, once per seat. For each seat, ask the ques
 - Is the return clear: payback, margin, revenue share and minimum commitments?
 - Are assumptions labelled as assumptions?
 - Would a sceptical CFO find a number that contradicts another page?
+
+**Chief Technology Officer**
+- Is the architecture clear: platform, host network, integrations, and who runs each part?
+- Are integrations named (billing, CRM, payments, eSIM, RICA, porting), with what the customer must build?
+- Are security, hosting location and POPIA data handling covered?
+- Are capacity, uptime and disaster recovery stated with figures the platform can back?
+- Are data export, exit and migration terms clear, so the customer can see any lock-in?
 
 **Chief Marketing Officer**
 - Is the customer's brand, logo and name used correctly?
@@ -63,13 +66,11 @@ Read the whole deliverable six times, once per seat. For each seat, ask the ques
 - Are known risks named with a mitigation?
 
 ## 3. Fix, then flag
-
 - Fix every failure you can fix from the sources you have. Never invent a figure, name, client, date or quote to close a gap.
 - Anything you cannot fix goes in the verdict as an open point for Edward, with the reason.
 - Rate each seat: Pass, Pass with notes, or Fail. One Fail means the work is not ready. Say so plainly.
 
 ## 4. Attach the verdict
-
 When you present the work to Edward, add a short panel verdict. Put it in the chat reply, the Approvals item note, or the routine run doc. Do not put it inside the
 customer-facing document or site.
 
@@ -78,6 +79,7 @@ Use this shape:
 | Seat | Verdict | Main point |
 |---|---|---|
 | Finance | Pass with notes | Set-up fee shown ex VAT only. |
+| Technology | Pass with notes | No hosting location for subscriber data. |
 | Marketing | Pass | |
 | Legal | Fail | Page 4 promises 99.99% uptime; the host SLA is 99.5%. |
 | Sales | Pass | |
@@ -89,8 +91,7 @@ Then list:
 
 Keep the verdict under 150 words. Use headings of 3 words or fewer, UK plain English and no em or en dashes.
 ## Scope
-
 - Customer-facing work gets the full panel.
-- Internal work (EXCO report, Group Sales update, Approvals emails to colleagues) gets the full panel too. Use the internal reader's view: EXCO's CFO, marketing, legal,
+- Internal work (EXCO report, Group Sales update, Approvals emails to colleagues) gets the full panel too. Use the internal reader's view: EXCO's CFO, CTO, marketing, legal,
   sales, procurement and operations leads.
 - A one-line chat answer does not need the panel.
