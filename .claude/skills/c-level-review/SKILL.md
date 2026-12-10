@@ -1,11 +1,15 @@
 ---
 name: c-level-review
-description: Edward's mandatory customer executive review. Before any document, deck, proposal, pitch, report, email, website or app is shown to Edward or marked ready, review it critically as the customer's C-level panel would read it - finance, marketing, legal, sales, procurement and service quality - fix what can be fixed, and attach a short panel verdict. Use for every deliverable produced for Edward, including routine outputs, Approvals items, EXCO and Group Sales reports, proposals and client sites, even if Edward does not ask for a review.
+description: >-
+  Edward's mandatory customer executive review. Before any document, deck, proposal, pitch, report, email, website or app is shown to Edward or marked ready, review it
+  critically as the customer's C-level panel would read it - finance, marketing, legal, sales, procurement and service quality - fix what can be fixed, and attach a short
+  panel verdict. Use for every deliverable produced for Edward, including routine outputs, Approvals items, EXCO and Group Sales reports, proposals and client sites, even
+  if Edward does not ask for a review.
 ---
-
 # Customer executive review
 
-Edward Wicks (CCO, MVNE) set this rule on 10 December 2026. Every deliverable goes through this review before Edward sees it. Apply the plain-english-qa standard as well. This skill does not replace it.
+Edward Wicks (CCO, MVNE) set this rule on 10 December 2026. Every deliverable goes through this review before Edward sees it. Apply the plain-english-qa standard as well.
+This skill does not replace it.
 
 ## 1. Name the reader
 
@@ -66,7 +70,8 @@ Read the whole deliverable six times, once per seat. For each seat, ask the ques
 
 ## 4. Attach the verdict
 
-When you present the work to Edward, add a short panel verdict. Put it in the chat reply, the Approvals item note, or the routine run doc. Do not put it inside the customer-facing document or site.
+When you present the work to Edward, add a short panel verdict. Put it in the chat reply, the Approvals item note, or the routine run doc. Do not put it inside the
+customer-facing document or site.
 
 Use this shape:
 
@@ -78,15 +83,14 @@ Use this shape:
 | Sales | Pass | |
 | Procurement | Pass with notes | No quote validity date. |
 | Service quality | Pass | |
-
 Then list:
 - **Fixed:** what you changed because of the review.
-- **Open for Edward:** what still needs his decision or information.
+- **Open for Edward:** what still needs Edward's decision or information.
 
 Keep the verdict under 150 words. Use headings of 3 words or fewer, UK plain English and no em or en dashes.
-
 ## Scope
 
 - Customer-facing work gets the full panel.
-- Internal work (EXCO report, Group Sales update, Approvals emails to colleagues) gets the full panel too. Use the internal reader's view: EXCO's CFO, marketing, legal, sales, procurement and operations leads.
+- Internal work (EXCO report, Group Sales update, Approvals emails to colleagues) gets the full panel too. Use the internal reader's view: EXCO's CFO, marketing, legal,
+  sales, procurement and operations leads.
 - A one-line chat answer does not need the panel.
