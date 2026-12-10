@@ -1,0 +1,92 @@
+---
+name: c-level-review
+description: Edward's mandatory customer executive review. Before any document, deck, proposal, pitch, report, email, website or app is shown to Edward or marked ready, review it critically as the customer's C-level panel would read it - finance, marketing, legal, sales, procurement and service quality - fix what can be fixed, and attach a short panel verdict. Use for every deliverable produced for Edward, including routine outputs, Approvals items, EXCO and Group Sales reports, proposals and client sites, even if Edward does not ask for a review.
+---
+
+# Customer executive review
+
+Edward Wicks (CCO, MVNE) set this rule on 10 December 2026. Every deliverable goes through this review before Edward sees it. Apply the plain-english-qa standard as well. This skill does not replace it.
+
+## 1. Name the reader
+
+Before reviewing, write down three things.
+- The customer: the company that receives the work. For an internal report, the reader is EXCO or the Group Sales team.
+- The decision the work asks for, such as "sign the MVNO Light order form" or "approve the Q1 launch budget".
+- The stage of the deal in Deal Funnel, because a first meeting needs different proof from a contract.
+
+If you cannot name the reader or the decision, the work is not ready. Fix that first.
+
+## 2. Read it as each executive
+
+Read the whole deliverable six times, once per seat. For each seat, ask the questions below and note every failure with its location.
+
+**Chief Financial Officer**
+- Does every figure have a source, and do the totals add up?
+- Are prices, currency, VAT and units stated, with any one-off and monthly fees kept apart?
+- Is the return clear: payback, margin, revenue share and minimum commitments?
+- Are assumptions labelled as assumptions?
+- Would a sceptical CFO find a number that contradicts another page?
+
+**Chief Marketing Officer**
+- Is the customer's brand, logo and name used correctly?
+- Is the value to their subscribers clear in one sentence?
+- Does it match the customer's segment and channels, or is it generic?
+- Is the design consistent, legible on mobile and free of placeholder text?
+
+**General Counsel**
+- Are there promises, guarantees or SLAs the business cannot back?
+- Are regulatory points correct: ICASA licensing, RICA, POPIA, number portability, host network terms?
+- Is any confidential information about another client exposed?
+- Are trademarks, logos and third-party content used with care?
+- Are terms that need a contract marked as subject to contract?
+
+**Chief Sales Officer (the customer's commercial lead)**
+- Is the offer clear: what they get, what it costs, and when?
+- Is the next step specific, with an owner and a date?
+- Are the obvious objections answered: price, risk, time to launch, why MVNE?
+- Is there proof: live clients, subscriber numbers, launch dates, references?
+
+**Head of Procurement**
+- Could they compare this with a competing bid line by line?
+- Are scope, exclusions, payment terms, validity period and assumptions stated?
+- Are supplier details complete: company name, contact, BEE status where relevant?
+- Is there anything vague that would trigger a clarification round?
+
+**Service Quality Executive (operations and customer experience)**
+- Are delivery dates, dependencies and responsibilities realistic and owned?
+- Are SLAs, support hours, escalation paths and reporting stated?
+- Is the subscriber journey covered end to end: activation, top-up, porting, support?
+- Are known risks named with a mitigation?
+
+## 3. Fix, then flag
+
+- Fix every failure you can fix from the sources you have. Never invent a figure, name, client, date or quote to close a gap.
+- Anything you cannot fix goes in the verdict as an open point for Edward, with the reason.
+- Rate each seat: Pass, Pass with notes, or Fail. One Fail means the work is not ready. Say so plainly.
+
+## 4. Attach the verdict
+
+When you present the work to Edward, add a short panel verdict. Put it in the chat reply, the Approvals item note, or the routine run doc. Do not put it inside the customer-facing document or site.
+
+Use this shape:
+
+| Seat | Verdict | Main point |
+|---|---|---|
+| Finance | Pass with notes | Set-up fee shown ex VAT only. |
+| Marketing | Pass | |
+| Legal | Fail | Page 4 promises 99.99% uptime; the host SLA is 99.5%. |
+| Sales | Pass | |
+| Procurement | Pass with notes | No quote validity date. |
+| Service quality | Pass | |
+
+Then list:
+- **Fixed:** what you changed because of the review.
+- **Open for Edward:** what still needs his decision or information.
+
+Keep the verdict under 150 words. Use headings of 3 words or fewer, UK plain English and no em or en dashes.
+
+## Scope
+
+- Customer-facing work gets the full panel.
+- Internal work (EXCO report, Group Sales update, Approvals emails to colleagues) gets the full panel too. Use the internal reader's view: EXCO's CFO, marketing, legal, sales, procurement and operations leads.
+- A one-line chat answer does not need the panel.
