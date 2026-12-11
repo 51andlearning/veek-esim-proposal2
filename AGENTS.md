@@ -18,5 +18,6 @@ Every MVNO proposal deck and document must include a worked example of the reven
 - 25,000 subscribers paying R500 a month bring in R12.5m a month.
 - Over 12 months, that is R150m.
 - Excluding 15% VAT, that is R10.87m a month and R130.4m over 12 months.
+- Show how many subscribers cover the monthly minimum fee at R500 ARPU. Use the minimum in the proposal. On the standard MVNO Light price card (R75,000 a month), 150 subscribers cover it (R75,000 divided by R500). Compared like for like with VAT, it is 173 subscribers. On a full MVNO minimum of R400,000, it is 800 subscribers, or 920 like for like with VAT. Round up. Say this covers the MVNE minimum fee only, not network or operating costs. (Edward Wicks, 11 December 2026.)
 
 Label it as an illustration. State that R500 is the monthly price the subscriber pays, including VAT, and that the base is held at 25,000 for all 12 months. State that the figures are revenue before network, MVNE and operating costs. Never present them as profit. Use a heading of 3 words or fewer, such as "Revenue at scale".
