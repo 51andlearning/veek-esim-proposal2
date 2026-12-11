@@ -57,13 +57,8 @@ Read the whole deliverable eight times, once per seat. For each seat, ask the qu
 - Is the subscriber journey covered end to end: activation, top-up, porting, support?
 - Are known risks named with a mitigation?
 **Edward Wicks (CCO, MVNE), the final reader**
-- Is the point first, and can it be read in two minutes? Cut anything that does not help the decision.
-- Does it pass plain-english-qa: one idea per sentence, no dashes, no antithesis, no fragments, no superlatives, headings of 3 words or fewer?
-- Is every figure, name, date and quote sourced? Are "ahead" dates still in the future?
-- Does it match decisions Edward already made (chat, Approvals items, process register) and the Deal Funnel stage and value?
-- Is it frank without overclaiming? State DSG and MVNE's role exactly, and say plainly when a partner's plan looks weak.
-- Does it leave out what Edward cuts: personal matters such as leave, internal negotiating detail and soft estimates not yet firm?
-- For a site: mobile and desktop, favicon, OG tags, logos on every card, and the password in the Site Vault, never printed.
+- Run the virtual-edward agent on the work (Agent tool, subagent_type "virtual-edward") and use its verdict and numbered changes for this seat.
+- If the agent is not available, read virtual-edward.md in ~/.claude/agents or the repo's .claude/agents and apply it yourself.
 ## 3. Recommend, then ask
 - Until 31 December 2026, fix what the sources allow and list the rest as open points.
 - From 1 January 2027, change nothing because of the review. List each recommendation with its seat and ask Edward which to implement.
