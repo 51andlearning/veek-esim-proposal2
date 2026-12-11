@@ -65,9 +65,11 @@ Read the whole deliverable seven times, once per seat. For each seat, ask the qu
 - Is the subscriber journey covered end to end: activation, top-up, porting, support?
 - Are known risks named with a mitigation?
 
-## 3. Fix, then flag
-- Fix every failure you can fix from the sources you have. Never invent a figure, name, client, date or quote to close a gap.
-- Anything you cannot fix goes in the verdict as an open point for Edward, with the reason.
+## 3. Recommend, then ask
+- Until 31 December 2026, fix what the sources allow and list the rest as open points.
+- From 1 January 2027, change nothing because of the review. List each recommendation with its seat and ask Edward which to implement.
+  In an unattended run, put the list on one Decision item on the Approvals page. Implement only what Edward picks.
+- Never invent a figure, name, client, date or quote to close a gap.
 - Rate each seat: Pass, Pass with notes, or Fail. One Fail means the work is not ready. Say so plainly.
 
 ## 4. Attach the verdict
@@ -75,7 +77,6 @@ When you present the work to Edward, add a short panel verdict. Put it in the ch
 customer-facing document or site.
 
 Use this shape:
-
 | Seat | Verdict | Main point |
 |---|---|---|
 | Finance | Pass with notes | Set-up fee shown ex VAT only. |
@@ -86,9 +87,8 @@ Use this shape:
 | Procurement | Pass with notes | No quote validity date. |
 | Service quality | Pass | |
 Then list:
-- **Fixed:** what you changed because of the review.
+- **Fixed** (until 31 December 2026) or **Recommended** (from 1 January 2027): numbered changes, so Edward can pick.
 - **Open for Edward:** what still needs Edward's decision or information.
-
 Keep the verdict under 150 words. Use headings of 3 words or fewer, UK plain English and no em or en dashes.
 ## Scope
 - Customer-facing work gets the full panel.

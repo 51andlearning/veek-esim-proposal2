@@ -10,4 +10,4 @@ No slide heading, in pptx or html, may have more than 3 words. This covers every
 
 # Customer executive review
 
-Before any document, deck or site is shown to Edward, run the c-level-review skill in .claude/skills/c-level-review: review it as the customer's finance, technology, marketing, legal, sales, procurement and service quality executives, fix what can be fixed, and attach the panel verdict. (Edward Wicks, 10 December 2026.)
+Before any document, deck or site is shown to Edward, run the c-level-review skill in .claude/skills/c-level-review: review it as the customer's finance, technology, marketing, legal, sales, procurement and service quality executives, fix what can be fixed, and attach the panel verdict. (Edward Wicks, 10 December 2026.) From 1 January 2027, fix nothing because of the review: list the panel recommendations and ask Edward which to implement (Edward Wicks, 11 December 2026).
