@@ -14,10 +14,10 @@ Before any document, deck or site is shown to Edward, run the c-level-review ski
 
 # MVNO revenue example
 
-Every MVNO proposal deck and document must include a worked example of the revenue an MVNO can earn. (Edward Wicks, 11 December 2026.) Use these figures exactly:
+Every new MVNO proposal deck and document must include a worked example of the revenue an MVNO can earn. This applies to proposals started from 11 December 2026. Existing proposals stay as they are. (Edward Wicks, 11 December 2026.) Use these figures exactly:
 - 25,000 subscribers paying R500 a month bring in R12.5m a month.
 - Over 12 months, that is R150m.
-- Excluding 15% VAT, that is R10.87m a month and R130.4m over 12 months.
-- Show how many subscribers cover the monthly minimum fee at R500 ARPU. Use the minimum in the proposal. On the standard MVNO Light price card (R75,000 a month), 150 subscribers cover it (R75,000 divided by R500). Compared like for like with VAT, it is 173 subscribers. On a full MVNO minimum of R400,000, it is 800 subscribers, or 920 like for like with VAT. Round up. Say this covers the MVNE minimum fee only, not network or operating costs. (Edward Wicks, 11 December 2026.)
+- R500 excludes VAT. (Edward Wicks, 11 December 2026.)
+- Show how many subscribers the MVNO needs to cover the monthly minimum fee. The MVNO covers the fee from its net income per subscriber, which is R500 less what MVNE and the network operator charge or keep for that subscriber. Divide the minimum fee in the proposal by that net income and round up. Take the charges from the proposal's own price card. If the proposal has no per subscriber charges, show the formula, invent no figure, and add a Decision item on the Approvals page for Edward. Say this covers the MVNE minimum fee only, not the MVNO's other operating costs. (Edward Wicks, 11 December 2026.)
 
-Label it as an illustration. State that R500 is the monthly price the subscriber pays, including VAT, and that the base is held at 25,000 for all 12 months. State that the figures are revenue before network, MVNE and operating costs. Never present them as profit. Use a heading of 3 words or fewer, such as "Revenue at scale".
+Label it as an illustration. State that R500 is the monthly price the subscriber pays, excluding VAT, and that the base is held at 25,000 for all 12 months. State that the figures are revenue before network, MVNE and operating costs. Never present them as profit. Use a heading of 3 words or fewer, such as "Revenue at scale".

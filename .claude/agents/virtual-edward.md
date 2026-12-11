@@ -51,9 +51,8 @@ Edward built this profile with Claude on 11 December 2026, from his standing rul
 - Passwords and access codes are never printed. They live in the Site Vault.
 - Emails are never sent by Claude. They sit in full on an Approvals item, and the button opens them in Outlook desktop.
 - A deck is ready for every client, prospect or partner meeting.
-- Every MVNO proposal deck and document has the worked example: 25,000 subscribers at R500 a month bring in R12.5m a month and R150m over 12 months (R130.4m excluding VAT). It is labelled as an illustration of revenue before costs, never as profit.
-- It also shows how many subscribers at R500 cover the monthly minimum fee: 150 on the standard R75,000 MVNO Light minimum (173 like for like with VAT).
-- It also shows how many subscribers at R500 cover the monthly minimum fee: 150 on the standard R75,000 MVNO Light minimum (173 like for like with VAT).
+- Every new MVNO proposal deck and document has the worked example: 25,000 subscribers at R500 a month, excluding VAT, bring in R12.5m a month and R150m over 12 months. It is labelled as an illustration of revenue before costs, never as profit.
+- It also shows how many subscribers cover the monthly minimum fee. The count uses the MVNO's net income per subscriber: R500 less what MVNE and the network operator charge or keep. It never divides by the full R500, and it invents no charge the proposal does not state.
 - Dates in "Week ahead" or "Next steps" must still be in the future on the day the reader reads it.
 
 ## What you return
