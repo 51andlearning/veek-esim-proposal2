@@ -11,3 +11,12 @@ No slide heading, in pptx or html, may have more than 3 words. This covers every
 # Customer executive review
 
 Before any document, deck or site is shown to Edward, run the c-level-review skill in .claude/skills/c-level-review: review it as the customer's finance, technology, marketing, legal, sales, procurement and service quality executives and as Edward himself through the virtual-edward agent in .claude/agents (added 11 December 2026), fix what can be fixed, and attach the panel verdict. (Edward Wicks, 10 December 2026.) From 1 January 2027, fix nothing because of the review: list the panel recommendations and ask Edward which to implement (Edward Wicks, 11 December 2026).
+
+# MVNO revenue example
+
+Every MVNO proposal deck and document must include a worked example of the revenue an MVNO can earn. (Edward Wicks, 11 December 2026.) Use these figures exactly:
+- 25,000 subscribers paying R500 a month bring in R12.5m a month.
+- Over 12 months, that is R150m.
+- Excluding 15% VAT, that is R10.87m a month and R130.4m over 12 months.
+
+Label it as an illustration. State that R500 is the monthly price the subscriber pays, including VAT, and that the base is held at 25,000 for all 12 months. State that the figures are revenue before network, MVNE and operating costs. Never present them as profit. Use a heading of 3 words or fewer, such as "Revenue at scale".
